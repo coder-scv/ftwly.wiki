@@ -1,1 +1,1 @@
-Welcome to the ftwly wiki!
+课程表
